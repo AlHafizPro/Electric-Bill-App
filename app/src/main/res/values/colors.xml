@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_button">#2196F3</color>
+    <color name="light_bg">#F5F7FA</color>
+    <color name="white_card">#FFFFFF</color>
+    <color name="green_success">#4CAF50</color>
+    <color name="red_error">#F44336</color>
+    <color name="dark_text">#333333</color>
+    <color name="light_green">#E8F5E9</color>
+    <color name="light_orange">#FFF3E0</color>
+</resources>
